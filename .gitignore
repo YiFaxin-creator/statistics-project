@@ -1,0 +1,104 @@
+# ---------- OS / editor junk ----------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+# virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+# testing / coverage
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+profile_default/
+ipython_config.py
+# mypy / type checkers
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+# ruff
+.ruff_cache/
+
+# ---------- R ----------
+.Rhistory
+.RData
+.Rproj.user/
+.Rapp.history
+*.Rproj
+.Renviron
+# knitr / R Markdown outputs
+*_cache/
+/cache/
+*_files/
+/files/
+*.utf8.md
+*.knit.md
+# renv / packrat (NOTE: keep renv.lock tracked — do not ignore it)
+renv/library/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/staging/
+renv/temp/
+packrat/lib*/
+packrat/src/
+
+# ---------- Logs, temp, large/data artifacts ----------
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+tmp/
+temp/
